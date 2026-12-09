@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fashion Deals Kenya | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">FASHION DEALS KENYA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Discover Your Style</h1>
+
+        <p>
+            Explore fashionable shoes, clothing and
+            accessories at amazing prices.
+        </p>
+
+        <a href="#featured" class="btn">
+            Explore Products
+        </a>
+
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+
+        <h2 class="section-title">Explore Our Categories</h2>
+
+        <p class="section-description">
+            Find your favourite fashion collections.
+        </p>
+
+        <div class="categories">
+
+            <a href="shoes.html" class="category">
+                <h3>Shoes</h3>
+                <p>Discover stylish footwear.</p>
+            </a>
+
+            <a href="clothing.html" class="category">
+                <h3>Clothing</h3>
+                <p>Explore modern fashion.</p>
+            </a>
+
+            <a href="accessories.html" class="category">
+                <h3>Accessories</h3>
+                <p>Complete your style.</p>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Product Search -->
+<section class="search-section">
+
+    <h2>Find Your Favourite Products</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search shoes, clothes, handbags..."
+    >
+
+</section>
+
+    <!-- Featured Products -->
+    <section class="products" id="featured">
+
+        <h2 class="section-title">Featured Products</h2>
+
+        <p class="section-description">
+            Discover our popular fashion products.
+        </p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                     alt="Red sneakers">
+
+                <h3>Fashion Sneakers</h3>
+
+                <p class="price">KSh 2,500</p>
+
+                <a href="shoes.html" class="shop-btn">View Product</a>
+
+            </div>
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+                     alt="Women's handbag">
+
+                <h3>Women's Handbag</h3>
+
+                <p class="price">KSh 1,800</p>
+
+                <a href="accessories.html" class="shop-btn">View Product</a>
+
+            </div>
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600"
+                     alt="Men's shirt">
+
+                <h3>Men's Shirt</h3>
+
+                <p class="price">KSh 1,500</p>
+
+                <a href="clothing.html" class="shop-btn">View Product</a>
+
+            </div>
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                     alt="Fashion watch">
+
+                <h3>Fashion Watch</h3>
+
+                <p class="price">KSh 2,000</p>
+
+                <a href="accessories.html" class="shop-btn">View Product</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Fashion Deals Kenya. All rights reserved.</p>
+
+        <p>Fashion | Shoes | Accessories</p>
+
+             <div class="footer-links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="disclosure.html">Affiliate Disclosure</a>
+    <a href="terms.html">Terms and Conditions</a>
+</div>
+
+    </footer>
+
+    <script>
+
+const searchInput = document.getElementById("searchInput");
+
+const products = document.querySelectorAll(".product-card");
+
+searchInput.addEventListener("input", function () {
+
+    const searchValue = searchInput.value.toLowerCase();
+
+    products.forEach(function (product) {
+
+        const productName = product.querySelector("h3").textContent.toLowerCase();
+
+        if (productName.includes(searchValue)) {
+
+            product.style.display = "block";
+
+        } else {
+
+            product.style.display = "none";
+
+        }
+
+    });
+
+});
+
+</script>
+
+<a
+    href="https://wa.me/254715507031"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    Contact Us on WhatsApp
+</a>
+
+</body>
+</html>
